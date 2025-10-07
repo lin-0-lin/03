@@ -1,0 +1,39 @@
+/* 容器，使两个攻击范围并排 */
+.container {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin-top: 50px;
+}
+
+/* 每个攻击范围的盒子 */
+.range-box {
+  text-align: center;
+  border: 1px solid #333;
+  padding: 15px;
+  border-radius: 5px;
+}
+
+/* 战场容器，使用 Grid 布局 */
+.battlefield {
+  display: grid;
+  grid-template-columns: repeat(5, 30px);
+  grid-template-rows: repeat(5, 30px);
+  gap: 5px;
+  margin-top: 10px;
+}
+
+/* 干员格子样式 */
+.operator {
+  width: 30px;
+  height: 30px;
+  background-color: blue;
+}
+
+/* 攻击范围格子样式 */
+.range {
+  width: 30px;
+  height: 30px;
+  border: 1px solid gray;
+  box-sizing: border-box;
+}
